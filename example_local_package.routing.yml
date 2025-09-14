@@ -1,0 +1,7 @@
+example_local_package.pdf:
+  path: '/example-local-package/pdf'
+  defaults:
+    _controller: '\Drupal\example_local_package\Controller\PdfController::generatePdf'
+    _title: 'PDF'
+  requirements:
+    _permission: 'access content'

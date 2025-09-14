@@ -1,0 +1,5 @@
+name: 'Example Local Package'
+type: module
+description: 'Module to show an example of a local package in DPL CMS'
+package: 'Local'
+core_version_requirement: ^10
